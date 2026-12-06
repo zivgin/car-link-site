@@ -1,25 +1,36 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drivetale</title>
-<style>
-:root { --bg: #f7f9fb; --fg: #1b232a; --accent: #0b6e99; }
-@media (prefers-color-scheme: dark) { :root { --bg: #101417; --fg: #e6ebef; --accent: #5cc1e8; } }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 760px; margin: 0 auto; padding: 32px 16px; }
-a { color: var(--accent); }
-</style>
-</head>
-<body>
-<main>
-<h1>Drivetale</h1>
-<p>Understand your car and track every drive with a Bluetooth OBD2 adapter. Everything stays on your phone: no account, no ads, no analytics.</p>
-<ul>
-<li><a href="privacy/">Privacy policy</a></li>
-<li>Support: zivgin@gmail.com</li>
-</ul>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drivetale: OBD2 trip and fuel log</title>
+<meta name="description" content="Every drive logged by itself: route, fuel, cost. Any ELM327 adapter. No ads.">
+<link rel="icon" href="img/icon.png"><style>:root{--navy:#1e3550;--navy2:#2c4a6b;--blue:#3d5a80;--accent:#2f6fd6;--bg:#f4f6fa;--card:#fff;--fg:#1b232a;--muted:#5b6774}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1722;--card:#18222f;--fg:#e6ebef;--muted:#9aa7b4;--accent:#7fb0ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:56px 0 64px;text-align:center}
+.hero img{width:96px;height:96px;border-radius:24px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.hero h1{font-size:2.6rem;margin:16px 0 4px}.hero p{font-size:1.2rem;opacity:.9;margin:0 auto;max-width:620px}
+.btn{display:inline-block;margin-top:24px;background:#fff;color:var(--navy);padding:12px 28px;border-radius:999px;font-weight:600;text-decoration:none}
+section{padding:48px 0}h2{font-size:1.7rem;margin:0 0 20px;text-align:center}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 2px 10px rgba(20,40,70,.08)}
+.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shots figure{margin:0;flex:0 0 240px;scroll-snap-align:start}.shots img{width:100%;border-radius:16px;display:block}
+.shots figcaption{text-align:center;font-size:.85rem;color:var(--muted);margin-top:6px}
+.join{background:var(--navy);color:#fff;border-radius:24px;padding:32px;text-align:center}.join p{opacity:.9}
+footer{text-align:center;color:var(--muted);padding:32px 0;font-size:.9rem}
+</style></head><body>
+<header class="hero"><div class="wrap"><img src="img/icon.png" alt="Drivetale icon">
+<h1>Drivetale</h1><p>Every drive logged by itself: route, fuel, cost. Any ELM327 adapter. No ads.</p>
+<a class="btn" href="#join">Join the test</a></div></header>
+<main class="wrap">
+<section><h2>What it does</h2><p style="text-align:center;max-width:680px;margin:0 auto 24px;color:var(--muted)">Plug a Bluetooth or Wi-Fi ELM327 OBD2 adapter into your car, and every drive is logged by itself. No buttons to press, no account to create.</p><div class="grid"><div class="card"><h3>A story for every drive</h3><p>When you park: where you went, distance, time, fuel, cost, idling and a route map.</p></div><div class="card"><h3>Fuel and cost</h3><p>Fuel of every trip estimated from your car's own sensors and turned into money.</p></div><div class="card"><h3>Fault codes in plain words</h3><p>Read the codes behind the check engine light, with what each usually means.</p></div><div class="card"><h3>Live dashboard</h3><p>Speed, temperature, battery and every value your car reports, each with a short help text.</p></div><div class="card"><h3>Your driving history</h3><p>Trip history, monthly totals and a map of all your drives.</p></div><div class="card"><h3>Private by design</h3><p>No account, no ads, no analytics. Your trips stay on your phone.</p></div><div class="card"><h3>For Home Assistant fans</h3><p>Optional: send live values to your own MQTT server, with discovery.</p></div><div class="card"><h3>Free, no subscription</h3><p>Every drive, every fault code and live data, free forever. Early users get Pro free.</p></div></div></section>
+<section><h2>Screenshots</h2><div class="shots"><figure><img src="img/0-home-year.jpg" alt="Your year on the road" loading="lazy" width="1080" height="1200"><figcaption>Your year on the road</figcaption></figure><figure><img src="img/1-trip-story.jpg" alt="Every drive logged by itself" loading="lazy" width="1080" height="1200"><figcaption>Every drive logged by itself</figcaption></figure><figure><img src="img/2-live.jpg" alt="Live data from any ELM327 adapter" loading="lazy" width="1080" height="1200"><figcaption>Live data from any ELM327 adapter</figcaption></figure><figure><img src="img/3-fault.jpg" alt="Fault codes in plain words" loading="lazy" width="1080" height="1200"><figcaption>Fault codes in plain words</figcaption></figure><figure><img src="img/4-history.jpg" alt="Your driving history" loading="lazy" width="1080" height="1200"><figcaption>Your driving history</figcaption></figure><figure><img src="img/5-all-drives-map.jpg" alt="All your drives on one map" loading="lazy" width="1080" height="1200"><figcaption>All your drives on one map</figcaption></figure><figure><img src="img/6-privacy-about.jpg" alt="No account, no ads" loading="lazy" width="1080" height="1200"><figcaption>No account, no ads</figcaption></figure><figure><img src="img/7-home-assistant-mqtt.jpg" alt="Works with Home Assistant (MQTT)" loading="lazy" width="1080" height="1200"><figcaption>Works with Home Assistant (MQTT)</figcaption></figure></div></section>
+<section id="join"><div class="join"><h2>Join the test</h2>
+<p>Drivetale is free and in closed testing on Google Play for Android. Want in? Send an email with the Google account you use on your phone and we will add you.</p>
+<!-- TODO(play-test-url): replace the mailto below with the Play testing opt-in URL when ready, e.g. https://play.google.com/apps/testing/com.zivgin.carlink -->
+<a class="btn" href="mailto:zivgin@gmail.com?subject=Drivetale%20test">Ask to join</a>
+<p style="font-size:.9rem;margin-top:16px">You need a car with an OBD2 socket (most cars from 2001 petrol, 2004 diesel) and an ELM327 adapter over classic Bluetooth or Wi-Fi.</p></div></section>
 </main>
-</body>
-</html>
+<footer><a href="privacy/">Privacy policy</a> &middot; Contact: <a href="mailto:zivgin@gmail.com">zivgin@gmail.com</a><br>Drivetale shows what your car reports. It is not a replacement for a mechanic.</footer>
+</body></html>
